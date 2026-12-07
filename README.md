@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C457%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C458%20hrs%209%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-618%20hrs%2040%20mins-blue?style=flat)
 
@@ -28,43 +28,43 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    12 hrs              ████████░░░░░░░░░░░░░░░░░   33.82 % 
-Markdown                 8 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   24.70 % 
-Fork                     6 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   18.07 % 
-Org                      4 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
-Swift                    2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Other                    11 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   34.01 % 
+Markdown                 8 hrs 30 mins       ██████░░░░░░░░░░░░░░░░░░░   24.40 % 
+Fork                     7 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.69 % 
+Org                      3 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
+Swift                    2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
 
 🔥 Editors: 
-Chrome                   18 hrs 57 mins      █████████████░░░░░░░░░░░░   53.34 % 
-ChatGPT                  4 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
-Codex Vscode             4 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
-Emacs                    4 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
-Zotero                   3 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.01 % 
+Chrome                   18 hrs 58 mins      ██████████████░░░░░░░░░░░   54.42 % 
+ChatGPT                  4 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
+Codex Vscode             4 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+Emacs                    3 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+Zotero                   3 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 14 mins (51.36%)
+⏱ AI Coding Time: 17 hrs 11 mins (49.3%)
 
-✍️ 4,721 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,857 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 7,740,378 Input Tokens, 734,278 Output Tokens
+🔤 7,481,488 Input Tokens, 661,848 Output Tokens
 
-💵 $159.39 Estimated AI Cost This Week
+💵 $154.76 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 265 AI Prompts
+🧠 31 AI Sessions, 254 AI Prompts
 
-Opus                     4,364 lines         ███████████████████████░░   92.22 % 
-GPT                      368 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
+Opus                     1,513 lines         ████████████████████░░░░░   81.26 % 
+GPT                      349 lines           █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 994 characters per prompt
+📄 Detailed Prompter — average 1,033 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 06/12/2026 19:20:44 UTC
+ Last Updated on 07/12/2026 01:49:53 UTC
 <!--END_SECTION:waka-->
