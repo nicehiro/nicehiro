@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C469%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C473%20hrs%2019%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-627%20hrs%2045%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-629%20hrs%2019%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.06%20million%20lines%20of%20code-blue?style=flat)
 
@@ -28,42 +28,42 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Fork                     12 hrs 10 mins      █████████░░░░░░░░░░░░░░░░   37.27 % 
-Other                    10 hrs 48 mins      ████████░░░░░░░░░░░░░░░░░   33.10 % 
-TeX                      5 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
-Markdown                 1 hr 49 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
-BibTeX                   1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
+Fork                     11 hrs 41 mins      ██████████░░░░░░░░░░░░░░░   39.25 % 
+Other                    9 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   33.01 % 
+TeX                      5 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
+BibTeX                   1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
+Nix                      28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 
 🔥 Editors: 
-Chrome                   19 hrs 59 mins      ███████████████░░░░░░░░░░   61.22 % 
-Codex Vscode             3 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-ChatGPT                  3 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
-Zotero                   3 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-Antigravity CLI          1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Chrome                   18 hrs 52 mins      ████████████████░░░░░░░░░   63.36 % 
+Codex Vscode             3 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
+Zotero                   2 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
+ChatGPT                  2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
+Antigravity CLI          1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 42 mins (51.14%)
+⏱ AI Coding Time: 16 hrs 1 min (53.82%)
 
-✍️ 456 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 261 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,146,963 Input Tokens, 356,864 Output Tokens
+🔤 3,345,584 Input Tokens, 150,044 Output Tokens
 
-💵 $99.06 Estimated AI Cost This Week
+💵 $77.16 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 295 AI Prompts
+🧠 31 AI Sessions, 313 AI Prompts
 
-GPT                      457 lines           █████████████████████████   100.00 % 
+GPT                      262 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,182 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📄 Detailed Prompter — average 910 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 10/12/2026 11:07:46 UTC
+ Last Updated on 11/12/2026 05:22:35 UTC
 <!--END_SECTION:waka-->
