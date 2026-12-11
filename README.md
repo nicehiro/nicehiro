@@ -28,42 +28,42 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Fork                     11 hrs 41 mins      ██████████░░░░░░░░░░░░░░░   39.25 % 
-Other                    9 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   33.01 % 
-TeX                      5 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
-BibTeX                   1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
-Nix                      28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Fork                     10 hrs 58 mins      ██████████░░░░░░░░░░░░░░░   38.40 % 
+Other                    9 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   34.06 % 
+TeX                      5 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   18.15 % 
+BibTeX                   1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+Nix                      28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
 
 🔥 Editors: 
-Chrome                   18 hrs 52 mins      ████████████████░░░░░░░░░   63.36 % 
-Codex Vscode             3 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
-Zotero                   2 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
-ChatGPT                  2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
-Antigravity CLI          1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
+Chrome                   17 hrs 58 mins      ████████████████░░░░░░░░░   62.88 % 
+Zotero                   3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
+Codex Vscode             2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
+ChatGPT                  1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
+Antigravity CLI          1 hr 43 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 1 min (53.82%)
+⏱ AI Coding Time: 14 hrs 2 mins (49.12%)
 
-✍️ 261 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 213 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,345,584 Input Tokens, 150,044 Output Tokens
+🔤 2,685,152 Input Tokens, 128,091 Output Tokens
 
-💵 $77.16 Estimated AI Cost This Week
+💵 $48.21 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 313 AI Prompts
+🧠 32 AI Sessions, 282 AI Prompts
 
-GPT                      262 lines           █████████████████████████   100.00 % 
+GPT                      214 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 910 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📄 Detailed Prompter — average 826 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 11/12/2026 05:22:35 UTC
+ Last Updated on 11/12/2026 22:57:13 UTC
 <!--END_SECTION:waka-->
