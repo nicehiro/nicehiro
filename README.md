@@ -28,42 +28,42 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Image (jpeg)             6 hrs 25 mins       ████████░░░░░░░░░░░░░░░░░   31.33 % 
-TeX                      6 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   29.60 % 
-Other                    4 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.54 % 
-Image (png)              2 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
-Python                   32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+Image (jpeg)             5 hrs 58 mins       ██████████░░░░░░░░░░░░░░░   41.44 % 
+TeX                      3 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   25.94 % 
+Other                    3 hrs 21 mins       ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
+Markdown                 31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+Python                   25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
 
 🔥 Editors: 
-Chrome                   13 hrs 30 mins      ████████████████░░░░░░░░░   65.86 % 
-Antigravity CLI          2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-Preview                  1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
-Codex Vscode             1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
-ChatGPT                  1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
+Chrome                   10 hrs 25 mins      ██████████████████░░░░░░░   72.39 % 
+Codex Vscode             1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+ChatGPT                  1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+Antigravity CLI          49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+Preview                  36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 40 mins (71.51%)
+⏱ AI Coding Time: 9 hrs 16 mins (64.41%)
 
-✍️ 450 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 292 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,835,122 Input Tokens, 227,887 Output Tokens
+🔤 1,024,889 Input Tokens, 171,012 Output Tokens
 
-💵 $54.45 Estimated AI Cost This Week
+💵 $37.45 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 154 AI Prompts
+🧠 11 AI Sessions, 88 AI Prompts
 
-GPT                      488 lines           █████████████████████████   100.00 % 
+GPT                      314 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,160 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📚 Verbose Prompter — average 3,641 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 17:05:13 UTC
+ Last Updated on 24/12/2026 22:33:41 UTC
 <!--END_SECTION:waka-->
