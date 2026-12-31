@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C513%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C517%20hrs%2032%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-666%20hrs%2017%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-668%20hrs%2054%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.09%20million%20lines%20of%20code-blue?style=flat)
 
@@ -28,43 +28,43 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Markdown                 3 hrs 6 mins        █████████████░░░░░░░░░░░░   50.96 % 
-Other                    1 hr 16 mins        █████░░░░░░░░░░░░░░░░░░░░   20.95 % 
-Image (jpeg)             45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
-Python                   44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Image (png)              8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+Markdown                 7 hrs 19 mins       █████████████████░░░░░░░░   66.26 % 
+Other                    2 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
+Python                   44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+Image (jpeg)             28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+Image (png)              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
 
 🔥 Editors: 
-Chrome                   4 hrs 19 mins       ██████████████████░░░░░░░   71.19 % 
-ChatGPT                  49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
-Codex Vscode             26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
-Preview                  18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
-Antigravity CLI          9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+Chrome                   8 hrs 23 mins       ███████████████████░░░░░░   75.95 % 
+ChatGPT                  1 hr 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
+Codex Vscode             50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
+Preview                  18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Antigravity CLI          18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 28 mins (57.15%)
+⏱ AI Coding Time: 6 hrs 5 mins (55.07%)
 
-✍️ 2,082 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,104 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 646,224 Input Tokens, 229,044 Output Tokens
+🔤 1,248,789 Input Tokens, 286,511 Output Tokens
 
-💵 $13.32 Estimated AI Cost This Week
+💵 $25.71 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 48 AI Prompts
+🧠 21 AI Sessions, 72 AI Prompts
 
-Opus                     2,064 lines         █████████████████████████   99.14 % 
-GPT                      18 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Opus                     2,064 lines         ████████████████████████░   96.36 % 
+GPT                      78 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 706 characters per prompt
+📄 Detailed Prompter — average 565 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/12/2026 18:21:04 UTC
+ Last Updated on 31/12/2026 00:23:38 UTC
 <!--END_SECTION:waka-->
