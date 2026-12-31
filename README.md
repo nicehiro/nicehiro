@@ -28,24 +28,24 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Markdown                 7 hrs 19 mins       █████████████████░░░░░░░░   66.26 % 
-Other                    2 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
-Python                   44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
-Image (jpeg)             28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-Image (png)              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Markdown                 8 hrs 21 mins       █████████████████░░░░░░░░   69.15 % 
+Other                    2 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
+Python                   44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+Image (jpeg)             28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 % 
+Image (png)              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 
 🔥 Editors: 
-Chrome                   8 hrs 23 mins       ███████████████████░░░░░░   75.95 % 
-ChatGPT                  1 hr 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
-Codex Vscode             50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-Preview                  18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
-Antigravity CLI          18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+Chrome                   9 hrs 25 mins       ████████████████████░░░░░   78.01 % 
+ChatGPT                  1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+Codex Vscode             50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.00 % 
+Preview                  18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
+Antigravity CLI          18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 5 mins (55.07%)
+⏱ AI Coding Time: 6 hrs 5 mins (50.34%)
 
 ✍️ 2,104 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
@@ -66,5 +66,5 @@ GPT                      78 lines            █░░░░░░░░░░�
 ```
 
 
- Last Updated on 31/12/2026 16:03:47 UTC
+ Last Updated on 31/12/2026 21:51:53 UTC
 <!--END_SECTION:waka-->
